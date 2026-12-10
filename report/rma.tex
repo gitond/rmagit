@@ -386,7 +386,6 @@ more. The research method choices were sensible, but execution was imperfect.
 % Main source for analysis: V3
 % 6-8 bullet points total, (RQs count as one), at least one under each
 % Research objective:
-% Research objective:
 % - Given that:
 %   - Computer vision is a disciplinary field, focusing on the interpretation of images and visual data using computer sysems
 %   - Currently the best performing solutions for certain CV tasks are DCNNs
@@ -394,22 +393,15 @@ more. The research method choices were sensible, but execution was imperfect.
 %
 % This thesis takes several transformer models developed for a CV task and compares them to each other as well as to pre-estabished DCNNs and explain methodoligacal and performance differences between them.
 
-%\begin{displayquote}
-%Konenäkö ja kuvien tunnistaminen tietokoneen avulla on erittäin pitkään tutkittu ongelma.
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%Kuvien tunnistaminen syvien neuroverkkojen avulla on koneoppimistehtävä, jossa parhaiten suorituvat menetelmät perustuvat tällä hetkellä konvoluutioneuroverkkoihin.
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%Transformer-arkkitehtuurit ovat alunperin luonnollisen kielen käsittelyyn suunniteltuja neuroverkkoja, mutta viimeaikainen tutkimus on osoittanut että niitä voidaan hyödyntää myös konenäön tehtäviin.
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%Tässä työssä tarkastellaan transformer-arkkitehtuureja, erityisesti konenäön tarpeisiin kehitettyjä transformer-malleja, sekä analysoidaan niiden menetelmällisiä ja suorituskyvyn eroja.
-%\end{displayquote} (T3)
-%%%%%%%%%%%%%%%%%%%%%%%%
+The thesis of \textcite{T3} starts from the following background: Computer 
+vision (CV) is a disciplinary field, focusing on the interpretation of images 
+and visual data using computer sysems. Currently the best performing solutions 
+for certain CV tasks are so called Deep Convolutional Neural Networks (DCNN). 
+However a new neural network architecture called transformer has been used in 
+CV applications more and more recently. Therefore this thesis aims to compare 
+the newer emerging technology, namely transformers, with the pre-established 
+technology, namely DCNN, in how they differ methodologically and 
+architecturally, and in their performance of given CV tasks.
 
 % Research questions:
 
@@ -423,58 +415,192 @@ more. The research method choices were sensible, but execution was imperfect.
 %\end{itemize}
 %\end{displayquote} (T3)
 
+	\par The thesis of \textcite{T3} was written in Finnish unlike all the 
+other theses chosen for this analysis. Nevertheless here are his research 
+questions as well as my translations of them:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|p{0.428in}|p{2.354in}|p{2.354in}|}
+\hline
+Code & Original text (FI)                                                                                                                                                                                       & Translated by me (EN)                                                                                                                                                                                                \\ \hline
+TK1  & Miten transformer-arkkitehtuuri eroaa konvoluutioneuroverkon arkkitehtuurista?                                                                                                                           & How does a transformer's architecture differ from a Convolutional Neural Network's architecture?                                                                                                                     \\ \hline
+TK2  & Mikä on transformer-arkkitehtuurin pohjalta tehdyn neuroverkon suorituskyky verrattuna \textit{state-of-art} konvoluutioverkkoon kuvien luokittelussa ja semanttisessa segmentoinnissa? & How well can a neural network based on the transformer-architecture perform when compared to a \textit{state-of-art} Convolutional Neural Network in image classification and semantic segmentation? \\ \hline
+\end{tabular}
+\end{table}
 
 % Research methods used:
 % - Both a literature review and an independent performance experiment (benchmark) is conducted.
 % - The thesis claims to be an empirical study and a "theoretical observation/review" (tarkastelu). However an empirical study should either test or create a theory (P2) and this study doesn't clearly do either; RQs don't clearly state a theory they test. Nor are the RQs clearly theory creating ones either. RQ1/TK1 could be percieved as such but it doesn't really generate new information as such; It's more of a literature review kind of question; better fits conceptual-analytical from (P2). RQ2/TK2 does generate new knowledge and could be percieved as a theory creating question.
 % - The literature review is used to answer RQ1/TK1, choose the appropriate neural networks for RQ2/TK2 and gather reported performance metrics for them. Search strings and databases were repoerted, however a more comprehensive lit review framework is not mentioned.
 
-%\begin{displayquote}
-%Transformer-arkkitehtuureita vertaillaan työssä konvoluutioneuroverkkoihin sekä kirjallisuudessa raportoitujen tuloksien perusteella sekä kokeellisin menetelmin.
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%pitkälti empiiristä tutkimusta sekä teoreettista tarkastelua. Empiirinen tukimusmenetelmä perustuu tutkimuskohteen havainnointiin ja mittaamiseen, joka tässä työssä tarkoittaa tutkittavien algoritmien hyvyyden arviointia tietyn aineiston ja ennustamistehtävän ratkaisussa.
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%When the past and present are empirically studied, we differentiate the theory-testing or theory-creating methods depending on whether there is a theory, model or framework guiding the study or is a researcher developing a new theory grounded on the gathered raw data.
-%\end{displayquote} (P2)
-
-%\begin{displayquote}
-%Tähän työhön valittiin eri arkkitehtuureita tekemällä haku Scopus-tietokantaan \textit{"image classification"AND transformers.}
-%\end{displayquote} (T3)
+	\par In his thesis \textcite{T3} conducts both a literature review and 
+a technical experiment to determine the performance of some chosen transformer 
+and DCNN models. Thus he claims that the thesis is a combination of an 
+empirical study and a theoretical observation or review (Finnish: 
+\textit{tarkastelu}). However an empirical study should either test or create 
+a theory\parencite{P2} and this study doesn't clearly do either. The research 
+questions don't clearly state a theory they test. They aren't clearly theory 
+creating research questions either. TK1 could be percieved as a question posed 
+to be answered by a new theory, but this question is answered by the 
+literature review and thus it produces no new knowledge but rather collects 
+and interprets old knowledge. This would make it a better fit for a 
+conceptual-analytical methodology than an empirical one.\parencite{P2} TK2 
+however does produce new knowledge and could be percieved as a theory creating 
+question.
+	 \par The literature review is used to answer TK1, choose the 
+appropriate neural network models for TK2 and gather reported performance 
+metrics for the chosen models. The exact methodology behind the literature 
+review is reported somewhat poorly. Search strings and databases are 
+reported,\parencite{T3} but this is not done in the methodology section but in 
+the middle of the literature review itself. It cannot be found at a quick 
+glance. Additionally no comprehensive literature review framework is mentioned 
+so its unclear how the literature was qualified for inclusion.
 
 % - The empirical experiment (benchmark) in this thesis was: two pre-trained transformers (ViT, Swin Transformer) and a pre-trained DCNN (EfficientNet B0), were fine-tuned on an image classification task on the Cifar100 dataset. Results are reported as both raw numbers (accuracy, percentage) and as a written narrative. This is a sign of the usage of mixed (both qualitative and quantitative) research methods.
 
-%\begin{displayquote}
-%Valitut mallit olivat \textsc{ViT, Swin Transformer} sekä \textsc{EfficientNet B0}, jotka ovat kirjallisuudessa esitellyiltä tuloksiltaan hyviä. Vertailuun valittu ongelma oli kuvien luokittelu eri luokkiin. Kuvien luokittelu valittiin vertailun tehtäväksi siksi, että se on konenäön tehtävistä yksinkertaisin. Aineistona testissä käytetään Cifar100-aineistoa
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%Kokeelliset tulokset osoittavat, että transformer-pohjaiset mallit ovat kilpailukykyisiä verrattuna konvoluutioneuroverkkoihin. Tässä työssä hienosäädetty ViT-malli saavutti 91,2\% ja Swin Transformer 85,78\% tarkkuuden, kun taas EfficientNet-malli, joka edustaa konvoluutioneuroverkkoja, saavutti 82,01\% tarkkuuden kuvien luokittelutehtävässä.
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%Aluksi otetaan käyttöön esikoulutettu malli, jossa on valmiiksi laskettuna painot tietylle aineistolle, tässä tapauksessa ImageNet-aineistolle. Muut kuin mallin päällikerros jäähdytetään (engl. \textit{freeze}) siten, että sen painot eivät voi muuttua koulutuksen aikana vaan ainoastaan päällimmäisen kerroksen painot lasketaan uudestaan. Näin saadaan laskettua ennustetukset. Päällikerroksen kouluttamisen jälkeen koko malli voidaan kouluttaa uudelleen, mutta tässä työssä tämä jätettiin tekemättä. Valmiina malleina käytettiin kirjastoista saatavia valmiita malleja.
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%Mallien hienosäädön perusteella, ilman kattavaa hyperparametrien säätämistä voidaan todeta että sekä \textsc{ViT} että \textsc{Swin Transformer}-pohjaisen mallin tarkkuus on parempi kuin konvoluutioverkkoihin perustuvan mallin. Kirjallisuudessa esitettyjen tuloksien, jotka on esitetty taulukossa 5.2, perusteella EfficientNet-mallin pitäisi päihittää Swin Transformer, koska käytössä oli mallin ensimmäinen versio. Tässä kokeellisessa osuudessa ei kuitenkaan ole käytetty samoja parametreja kuin kirjallisuudessa, joten eroja teoreettisiin tuloksiin voi esiintyä. Yleisesti ottaen sekä kokeellisten että kirjallisuudessa esiintyvien tuloksien perusteella voi arvioida, että sekä transformer- että konvoluutioneuroverkot pärjäävät hyvin luokittelutehtävässä. Molempien mallien koulutuksissa merkille pantavaa oli mallin kouluttamisen kesto, joka oli yli 20 minuuttia kaikilla malleilla.
-%\end{displayquote} (T3)
-
-%\begin{displayquote}
-%mixed method may involve analyzing both numerical and non-numerical data it may also present results in tables and graphs backed up by a strong narrative
-%\end{displayquote} (V2)
+	\par The experimental part of this thesis consisted of fine-tuning two 
+pre-trained transformers (ViT, Swin Transformer) and a pre-trained DCNN 
+(EfficientNet B0), on an image classification task on the Cifar100 
+dataset.\parencite{T3} Results are reported as both raw numbers (accuracy, 
+percentage) and as a written narrative. This kind of reporting would indicate 
+the usage of mixed (both qualitative and quantitative) research 
+methods.\parencite{V2}
 
 %%% V3 %%%
 % Examples of event/phenomena descriptions/interpretations in the text
+% - Of qualitative work: The literature review part of this thesis takes up 5 of the 8 chapters, and its main goal is to make the reader understand concepts relevant to the research question, such as machine learning, DL, convolutional neural networks and transformers, through broad enough descriptions so that a reader would understand the teerms in the depth needed to understand the research questions. (T3) This is consistent with qualitative research. (V3)
+
+	\par Qualitative research can typically be identified by using rich 
+descriptions in reporting.\parencite{V3} I'd argue that at least the 
+literature review part of this thesis fits this criteria as its main goal is 
+to make the reader understand concepts relevant to the research questions, 
+such as machine learning, DL, DCNNs and transformers, through broad enough 
+descriptions. This is done so that a reader would understand these terms in 
+the depth needed to understand the performance experiments conducted for TK2 
+and the differences of the basic architectures of the models in use, which 
+answers TK1.\parencite{T3}
+
 % Any methods mentioned in V3 used?
+% - Case study; Since RQ2/TK2 was about comparing DCNN performance to Image Transformer performance; And in essence individual models were used to represent both arcitectures; which'd also make this a case study of those specific models; This is a typical approach in applied research (V3); Although it must be noted that the results of this case study are reported in both raw numbers as well as interpretive description making this a mixed case study rather than a purely qualitative one.
+
+	\par Since TK2 was about comparing DCNN performance to Image 
+Transformer performance, and in essence individual models were used to 
+represent both arcitectures, we can argue that this thesis contains a case 
+study of the performance of individual CV-models and their performance on a 
+pre-defined task. This is a qualitative research method typically used in 
+applied research.\parencite{V3} Although it must be noted that the results of 
+this case study are reported in both raw numbers as well as interpretive 
+description, making this a mixed case study rather than a purely qualitative 
+one.
+
 % Steps of qualitative analysis described in V3 notes present?
+%  1. The usage of qualitative data sources: Maybe. If we count research articles as "qualitative documents"
+%  2. Data preparation/organization: Probably not; All "qualitative sources" used for this work were pre-existing, none were created specifically for this work
+%  3. Identifying themes & defining a classification structure: Yes; litR sources were classified according to the thesis structure
+%  4. Finding the appropriate data representation: Yes; The knowledge in the qualitative sources was extracted and summarized in written form; Some relevant tables are graphs are also included; Some by the (T3) author, some pre-existing; Although especially the tables extract quantitative data from the sources rather than qualitative
+
+	\par A qualitative research progress typically starts by gathering 
+data of qualitative nature. For example observation of phenomena, pre-existing 
+documents, focus groups and interviews are typically used.\parencite{V3} After 
+acquiring data this way a typical qualitative study would conduct a 
+three-step analysis, where the first step is preparing, organizng and 
+pre-processing data, the second step is identifying themes within the data and 
+defining a classification structure based on these themes and the final step 
+is finding a way to represent the findings in the finished study.\parencite{V3} 
+A major part of the work of \textcite{T3} is reinterpreting pre-published work 
+on the topic of CV-models. If we consider pre-existing research publications 
+as qualitative documents, then we can make an argument that \textcite{T3} does 
+use qualitative data sources. Of the three typical qualitative analysis steps 
+the data preparaton \& organization step is atypical in this work. This is 
+because this step usually consists of taking the newly created qualitative 
+data such as interviews, field notes etc., and processing it to a more easy to 
+use representation for the analysis by.\parencite{V3} But since \textcite{T3} 
+only uses pre-existing data this step is skipped in his work, unless we count 
+trivial things such as building a reference section as an example of 
+conducting this step. The other two steps are conducted in fairly 
+straight-forward fashion. The literature review part of this thesis consists 
+of five main chapters divided to twenty one total subchapters. This structure 
+is based on source topics where the relevant knowledge from each source is 
+discussed under the appropriate subchapter. This is an example of a 
+classification structure based on theme identification. Finally, \textcite{T3} 
+solves finding the appropriate data representation by extracting and 
+summarizing the knowledge present in his sources in a written form. He also 
+includes some relevant tables and graphs. Some of these are created by him, 
+while others are taken straight from the original sources. Although some of 
+the data, especially what's included in the tables, is of quantitative nature 
+rather than qualitative.
+
 % V3/4 quality analysis
-%%% %% %%%
+% - Has the researcher observed the subject long enough?
+%   - Not relevant here. This is abput ethnographical research (E3); Data quality on studying neural networks isn't reliant on how long the study goes on for.
+% - Do the researchers describe their observations at a deep, appropriate, detail level?
+%   - Not really; The only measured numeric values in the empirical study for RQ2/TK2 are are accuracy numbers even though other metrics are discussed in the literature review section; Only about two pages of the 60 page work discuss the results and even though that is not really a metric on how good the quality is I'd like to see a deeper analysis as well.
+% - Do they use as many sources as possible to confirm their observations?
+%   - Yes; Since a very significant part of this study is a literature review; and RQ1/TK1 is exclusively answered that way. And RQ2/TK2 also considers metrics reported by others, not just metrics measured by them so that's a plus. There are 62 sources in total, and they seem to be of high quality.
+% - Do they go back to the subject with the interpretations to get a comment of their preceived validity?
+%   - Not relevant here as this is not an ethnographical/phenomenological study
+% - Do they point out if a piece of collected data goes against the conclusions they reach?
+%   - Yes; In one such case one chose model performed better then another chosen model than expected based on the literature; This was then explained away by noting that precise parameter selections and version numbers differed between the experiments.
+% - Do they acknowledge their biases?
+%   - No
+% - Is the data/findings/interpretations peer reviewed?
+%   - This is a MSc Thesis; So no peer reviewing involved; But to get this published a professor had to have looked at it so some external auditing has happened.
+
+	\par Since a huge part of this thesis was qualitative, I find it 
+worthwhile to conduct a quality and validity analysis based on the work of 
+\textcite{E3}, while considering eight different strategies for ensuring 
+validity.\parencite{V3} These strategies are: observing the subject for a 
+prolonged period of time; describing the observations at a deep, appropriate, 
+detail level; using as many sources as possible to confirm the observations; 
+going back to a member of the studied subject group with an interpretation of 
+the gathered data to check their outlook on data validity; deliberately 
+drawing attention to individual pieces of data that go against the reached 
+conclusions if such data pieces exist; acknowledging any possible biases 
+present in the study; and finally letting the data, findings or 
+interpretations of the study be peer reviewed.
+	\par Of these strategies member checking and prolonged observation 
+relate specifically to ethnographical research and phenomenology and thus they 
+are not relevant here.\parencite{E3} Of the other strategies, I'd say that the 
+description level of the empirical study present in this thesis is not enough. 
+Even though the evaluation of machine learning models is a core theme in the 
+literature review conducted by \textcite{T3}, the only evaluation metrics he 
+himself publishes while answering TK2 are accuracy numbers. Other metrics are 
+actively discussed when answering TK1. Additionally only about two pages of 
+the sixty page work discuss the results gathered from the empirical study 
+portion of this work. While page count itself is not a metric of the quality 
+of the conducted work, I'd like to see more analysis of the conducted 
+empirical experiment.
+	\par On the other hand the usage of sources is done very well in this 
+work, since a very significant part of this study is a literature review.
+TK1 is naturally exclusively answered using secondary sources. However TK2 
+also considers metrics reported by others, not just metrics measured during 
+the experiments. This is an indication of high-quality source usage. This work 
+uses 62 sources total, and they seem to be of high quality.
+	\par There is a section in this work where one chosen model performed 
+better then another chosen model contrary to the reports published in used 
+literature. This was then explained away by noting that precise parameter 
+selections and version numbers differed between the experiments. This is a 
+tangible case of \textcite{T3} pointing out a piece of collected data going 
+against the hypotheses of the study, which is an indication of validity and 
+quality.\parencite{E3}\parencite{V3} On the other hand there is no 
+bias-acknowledgement section anywhere in this work. Finally I have to note 
+that since this work is a MSc Thesis, no peer reviewing in the classical sense 
+was involved in publishing it. Rather, to get this published a professor had 
+to have looked at it, so there is still some external auditing involved with 
+this work.
 
 % Should some other RM have been used:
+% - This kind of case study works perfectly well for a technological applied research project (E2)(V2); The biggest issues of this project come from the inbalance between the literature review part of this study and the empirical part of this study that is not really described all that much. Methodology, possible biases and limitations and result should've been discussed more at a deeper level. (E3)(V2)
+
+	\par Since this work is a technology based applied research project, 
+the case study based approach chosen for this work is perfectly valid and even 
+typical.\parencite{E2}\parencite{V3} The biggest issues of this project come 
+do not come from a badly chosen approach, but rather from the inbalance 
+between the literature review part of this study and the empirical part of 
+this study, which is not really described at an appropriate level of depth. 
+Additionally methodology, possible biases and limitations should've been 
+discussed more.\parencite{E3}\parencite{V3}
 
 \newpage
 \section{Requirements engineering practices for AI development – A case study in a mid-sized AI consulting company}
