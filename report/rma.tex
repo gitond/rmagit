@@ -606,70 +606,140 @@ discussed more.\parencite{E3}\parencite{V3}
 \section{Requirements engineering practices for AI development – A case study in a mid-sized AI consulting company}
 % https://aaltodoc.aalto.fi/server/api/core/bitstreams/f18a1d5d-1b24-414b-853b-7111caf85eff/content
 
-% PROGRESS SAVE
-% Using a:
-% Title -> Figures & tables (Content only) -> Methodology -> Abstract, figures & tables (incl. legends) -> Introduction -> Results & Discussion
-% method for reading scientific articles we've reached **Methodology**
-% CONTINUATION
-% 1. Read methodology chapter (incl 2.1 & 2.2)
-% 2. Conduct methodology chapter analysis (V1)
-% 3. Read abstracts (EN & FI), go through tablers & figures again
-% 4. Read introduction
-% 5. Based on abstracts & intro: bullets under: "Research objective", "Should some other RM have been used"
-% 6. AI assisted reading: chapters 3 (incl 3.1, 3.2, 3.3, 3.4), 4 (incl 4.1, 4.2, 4.3, 4.4), 5 (incl 5.1, 5.2, 5.3, 5.4, 5.5)
+% Research objective
 
-%%% %%% %%%
+In her thesis \textcite{T4} studies the way experts at a mid-sized Artificial 
+Intelligence (AI) consulting company interract with each other and their 
+customer specifically during Requirements Engineering (RE), the process within 
+a development work whose goal is to determine what criteria the fished product 
+will need to fulfill. She is motivated by the notion that RE is a critical and 
+much-studied step in traditional software development and it would be valuable 
+to also map out the unique RE challenges present in the development of modern 
+AI systems. \textcite{T4} conducts her work as a combined literature review 
+and empirical study, with the empirical parts of her work focusing on a 
+singular mid-sized AI consulting company.
 
-% Main source for analysis: V1
-% 6-8 bullet points total, (RQs count as one), at least one under each
-% Research objective:
-% Research questions:
+% Research questions
+
+	\par \textcite{T4} presents her research question in the following table, 
+with a clear distinction between the research questions answered by the 
+literature review and the empirical study:
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{|p{2.568in}|p{1.284in}|p{1.284in}|}
+\hline
+Research question                                                                              & Literature review & Empirical study \\ \hline
+RQ1: Which RE practices are important when developing AI systems                               & X                 &                 \\ \hline
+RQ2: How are requirements defined currently in the case company?                               &                   & X               \\ \hline
+RQ3: What are the key challenges faced by the case company in its RE process?                  &                   & X               \\ \hline
+RQ4: What RE practices could help prevent the key challenges in the case company’s RE process? & X                 & X               \\ \hline
+\end{tabular}
+\end{table}
+
+% Research methods used
+
+	\par This clear distinction between the two parts of the thesis 
+continue from the very beginning of the thesis, where the research questions 
+are introduced, close to the end of the thesis where the results are 
+discussed. As such the methodology section is in two parts too, with the first 
+part discussing how the literature review was conducted and the second part 
+discussing how the empirical experiment was conducted.
+	\par The literature review is strucuted and systematic and external 
+methodological literature is used as a basis for its design. Search terms are 
+constructed systematically and the logic behind their construction as well as 
+two tables of used search terms are presented in appendix A.\parencite{T4} The 
+literature review is conducted utilizing a collection of pre-existing 
+methodologies. The most central of these is something \textcite{T4} calls 
+trial-and-error search. This is essentially an application of the literature 
+review framework published by \textcite{E4}, although \textcite{E4} didn't use 
+the term \textit{trial-and-error search} in their original framework 
+description.
+	\par While the methodology presented by \textcite{E4} is the most 
+important framework used to conduct the literature review it isn't the only 
+one. Snowballing, both using a published framework\parencite{E5} and 
+non-systematic snowballing, that is finding publications of interest using 
+the publications already selected for the literature review, are used to 
+complement the trial-and-error search. Additionally three pre-existing 
+systematic literate reviews on RE are identified and used as a source of 
+composite knowledge.\parencite{T4} During the collection of literature for the 
+literature review, the found works were also compared against a set of 
+inclusion and exclusion criteria before being used in the work.\parencite{T4}
+	\par The sources collected in the literature review are then used to 
+perform a lightweight mapping study as described by \textcite{E4}. This is 
+quite similar to a thematic analysis,\parencite{P1}\parencite{E6} since 
+qualitative analysis is used to identify or map out themes from the gathered 
+literature. However thematic analysis is a method that aims to code a 
+collected dataset\parencite{P1}\parencite{E6} whereas a mapping study focuses 
+on generating an overview of a research field, by classifying published 
+research.\parencite{E4} So while the two methods may consist of similar steps 
+in practice, their goals and types of data that may be analyzed with them are 
+quite different.
+
+% Research methods used: empirical study
+
+	\par The empirical experiment included in this thesis is a case study, 
+where the study object is a single pre-defined company in the relevant field.
+This is very clearly stated, even in the title of this work.\parencite{T4} 
+The research purpose is exploratory: to explore the new set challenges and 
+specific criteria that the new field of AI development adds on to the ones 
+that are universal to RE in software development.\parencite{T4} The type of 
+data collected by the empirical experiment too is qualitative.\parencite{T4}
+	\par \textcite{T4} gains insight into the RE practices of the case 
+company by conducting a series of interviews with employees of different 
+backgrounds, positions and levels of technological competency. The interviews 
+are semi-structured with the precise structure they were based on included in 
+the finished work as an appendix.\parencite{T4} The precise interviewees were 
+chosen in collaboration with a representative from the company. There were a 
+total of seven interviews with most of them being 45-60 minutes 
+long. Their full transcripts aren't available.\parencite{T4}
+	\par While the literature review part of this work did identify themes 
+from the chosen literature using a method that I found similar to thematic 
+analysis\parencite{E4}, the empirical study explicitly names thematic 
+analysis as its data analysis method. The exacution of the thematic analysis 
+presented by \textcite{T4} is directly based on the work of \textcite{E6}, the 
+original publication of this method that \textcite{P1} also cites. 
+\textcite{T4} also names the software \texttt{atlas.TI} as the platform she 
+uses to conduct the thematic analysis on
+
+%    - (P1) presents an 8-point decision-making framework to represent what kind of choices researchers may make during different stages of an empirical study and how they affect one another. (T4) actually talks about how these decisions were made in sequence "validating" (P1); although mainly focusing on the tactical and operational phases of the research process.
+
+%\begin{displayquote}
+%The research process was executed following the research activities proposed by Runeson and Höst (2009):
+%\begin{enumerate}
+%	\item Case study design: deciding the objective of the study and choosing the case. Determining the research questions and methodology.
+%	\item Data collection: choosing the data sources and collecting the data for the study.
+%	\item Data analysis: performing data analysis with the chosen methods.
+%	\item Reporting: writing a report of the study, including the purpose of the study, the process and research methods, and conclusions.
+%\end{enumerate}
+%\end{displayquote} (T4)
+
+% - Qualitative data representation (V3): several summary tables; mostly for showcasing LitR results. Example: RE practice tables (head 2 abbreviation of re practice table 1 below)& others
 
 %\begin{displayquote}
 %\begin{table}[]
 %\centering
-%\begin{tabular}{|l|l|l|}
-%\hline
-%Research question                                                                              & Literature review & Empirical study \\ \hline
-%RQ1: Which RE practices are important when developing AI systems                               & X                 &                 \\ \hline
-%RQ2: How are requirements defined currently in the case company?                               &                   & X               \\ \hline
-%RQ3: What are the key challenges faced by the case company in its RE process?                  &                   & X               \\ \hline
-%RQ4: What RE practices could help prevent the key challenges in the case company’s RE process? & X                 & X               \\ \hline
+%\begin{tabular}{llll}
+%RE practice & Description                                                                        & Associated RE activity & References                                         \\
+%Interviews  & Interviews can help gather information about the users, their needs and painpoints & Elicitation            & Farinha and Da Silva (2013), Pacheco et al. (2018)
 %\end{tabular}
 %\end{table}
 %\end{displayquote} (T4)
 
-% Research methods used:
-% - Literature review & empirical study (RQ table)
-%   - Lit rev search details provided in appendix A
+% Analysis of methodology chapter (V1) based on the four steps described by (V1):
+%  1. Explain your methodological approach
+%     - Clear RQs; although they are under "structure of the thesis" and not under "methodology"; The type of collected data is described at an appropriate level
+%  2. Describe methods of data collection
+%     - Data sampling source selection method ✅, data gathering tools & procedures ✅ Interview counts & lengths ✅, Count on how many publications in final lit review ❌
+%     - Reasonably reproducable
+%  3. Describe methods of analysis
+%     - Data analysis methods named & described without going into the results,  used software named
+%  4. Evaluate & justify methodological choices
+%     - Decision making described. Justifies methodology choices at an appropriate level. Methodological research cited.
 
-%\begin{displayquote}
-%\begin{table}[]
-%\centering
-%\begin{tabular}{lll}
-%Concept 1                & Concept 2 & Example search query                     \\
-%Requirements engineering & practices & "requirements engineering" AND practices
-%\end{tabular}
-%\end{table}
-%\end{displayquote} (T4)
+% Should some other RM have been used:
 
-%   - Lit review systematic, external literature cited on techniques
-
-%\begin{displayquote}
-%The articles for the literature review were found by iteratively combining different search techniques. The searches were done on Google Scholar, Scopus, and IEEE Xplore. Trial-and-error search (Kuhrmann et al., 2016) was utilized as a preliminary technique to gain an overview of potential keywords and to further define the search queries.
-%\end{displayquote} (T4)
-
-%\begin{displayquote}
-%In this article, we present an experience-based guideline to aid researchers in designing systematic literature studies with special emphasis on the data collection and selection procedures. Our guideline aims at providing a blueprint for a practical and pragmatic path through the plethora of currently available practices and deliverables capturing the dependencies among the single steps. The guideline emerges from various mapping studies and literature reviews
-%\end{displayquote} (E4, Kuhrmann)
-
-% - Research Methodology: Case study
-
-%\begin{displayquote}
-%Requirements engineering practices for AI development - A case study in a mid-sized AI consulting company
-%\end{displayquote} (T4)
-
-% - Research methodology: Action Research/Canonical Action Research (CAR). This thesis seemingly meets CAR criteria: we aim to adress (or at least map out) organisational problems) in an actual company; **IMPORTANT**: consult (P1) for this!!
+% - This thesis could have been an Action Research/Canonical Action Research (CAR). This thesis seemingly The criteria for the first few steps of CAR: an organization (real-world company) is studied, organizational problems are identified and fixes to them are proposed. However it is unclear whether the changesare reported anywhere other than this thesis (i.e. brought back to the organisation in a meaningful way). CAR would require helping the organization integrate the proposed changes and then study the results of the changes. This kind of approach is not discussed in the thesis at all. Not even the future research section.
 
 %\begin{displayquote}
 %\begin{table}[]
@@ -688,38 +758,9 @@ discussed more.\parencite{E3}\parencite{V3}
 %\end{table}
 %\end{displayquote} (T4)
 
-% - Data Collection Method: Interview
-
 %\begin{displayquote}
-%\begin{table}[]
-%\centering
-%\begin{tabular}{ll}
-%Interviewee title        & Interview length \\
-%AI engineer              & 45 min           \\
-%Data scientist           & 60 min           \\
-%Senior AI engineer       & 45 min           \\
-%Digital product designer & 50 min           \\
-%UX team lead             & 50 min           \\
-%Project manager          & 20 min           \\
-%Responsibility manager   & 45 min          
-%\end{tabular}
-%\end{table}
-%\end{displayquote} (T4)
-
-% - Qualitative data representation (V3): several summary tables; mostly for showcasing LitR results. Example: RE practice tables (head 2 abbreviation of re practice table 1 below)& others
-
-%\begin{displayquote}
-%\begin{table}[]
-%\centering
-%\begin{tabular}{llll}
-%RE practice & Description                                                                        & Associated RE activity & References                                         \\
-%Interviews  & Interviews can help gather information about the users, their needs and painpoints & Elicitation            & Farinha and Da Silva (2013), Pacheco et al. (2018)
-%\end{tabular}
-%\end{table}
-%\end{displayquote} (T4)
-
-% Analysis of methodology chapter (V1)
-% Should some other RM have been used:
+%In other words, in action research, the researcher initiates an action in response to an organizational problem, and investigates the problem using a scientific approach, and examines how his/her actions/solutions influence the phenomenon while also learning and generating insights about the relationship between the action and the phenomenon.
+%\end{displayquote} (P1)
 
 \newpage
 \section{Monitoring of real-time data pipelines}
